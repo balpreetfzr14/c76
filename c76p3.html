@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>
+            arguument object
+            </title>
+        </head>
+        <body>
+            <p id="one"></p>
+            <script>
+                function max(){
+                    var max = 0;
+                    for(var i = 0; i < arguments.length; i++){
+                        if(arguments[i] > max){
+                            max = arguments[i];
+                        }
+                    }
+                    return max;
+                }
+                document.getElementById("one").innerHTML = "the maximum number is " + max(1,2,3,4,8,7,9,6,5)
+            </script>
+        </body>
+        
+</html>
